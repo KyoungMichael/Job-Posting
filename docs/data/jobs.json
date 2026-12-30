@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-29T04:28:53.645826+00:00",
+  "updated_at": "2026-12-30T03:06:17.641799+00:00",
   "queries_attempted": 96,
   "discovered_this_run": 0,
   "diagnostics": {
     "queries": 96,
-    "rss_results": 917,
-    "unique_urls": 551,
+    "rss_results": 944,
+    "unique_urls": 581,
     "verified": 0,
     "rejected": {
-      "검증 가능한 공고 형식 없음": 366,
-      "원문 접근 실패": 180,
+      "검증 가능한 공고 형식 없음": 441,
+      "원문 접근 실패": 135,
       "HTML 아님": 5
     },
     "by_source": {
       "전체": {
         "queries": 16,
-        "rss": 157,
+        "rss": 158,
         "verified": 0
       },
       "과거": {
         "queries": 16,
-        "rss": 154,
+        "rss": 159,
         "verified": 0
       },
       "사람인": {
         "queries": 8,
-        "rss": 73,
+        "rss": 79,
         "verified": 0
       },
       "자소설닷컴": {
         "queries": 8,
-        "rss": 77,
+        "rss": 74,
         "verified": 0
       },
       "LinkedIn": {
         "queries": 8,
-        "rss": 71,
+        "rss": 79,
         "verified": 0
       },
       "리멤버": {
         "queries": 8,
-        "rss": 77,
+        "rss": 79,
         "verified": 0
       },
       "한국벤처캐피탈협회": {
         "queries": 8,
-        "rss": 80,
+        "rss": 79,
         "verified": 0
       },
       "금융투자협회": {
         "queries": 8,
-        "rss": 77,
+        "rss": 79,
         "verified": 0
       },
       "잡코리아": {
         "queries": 8,
-        "rss": 74,
+        "rss": 79,
         "verified": 0
       },
       "원티드": {
         "queries": 8,
-        "rss": 77,
+        "rss": 79,
         "verified": 0
       }
     }
