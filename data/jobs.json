@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-31T03:12:14.355620+00:00",
+  "updated_at": "2027-01-01T03:21:58.745017+00:00",
   "queries_attempted": 96,
   "discovered_this_run": 0,
   "diagnostics": {
     "queries": 96,
-    "rss_results": 960,
-    "unique_urls": 580,
+    "rss_results": 952,
+    "unique_urls": 541,
     "verified": 0,
     "rejected": {
-      "검증 가능한 공고 형식 없음": 420,
-      "원문 접근 실패": 156,
-      "HTML 아님": 4
+      "원문 접근 실패": 152,
+      "검증 가능한 공고 형식 없음": 386,
+      "HTML 아님": 3
     },
     "by_source": {
       "전체": {
@@ -25,22 +25,22 @@
       },
       "사람인": {
         "queries": 8,
-        "rss": 80,
+        "rss": 83,
         "verified": 0
       },
       "자소설닷컴": {
         "queries": 8,
-        "rss": 80,
+        "rss": 85,
         "verified": 0
       },
       "LinkedIn": {
         "queries": 8,
-        "rss": 80,
+        "rss": 76,
         "verified": 0
       },
       "리멤버": {
         "queries": 8,
-        "rss": 80,
+        "rss": 77,
         "verified": 0
       },
       "한국벤처캐피탈협회": {
@@ -50,7 +50,7 @@
       },
       "금융투자협회": {
         "queries": 8,
-        "rss": 80,
+        "rss": 71,
         "verified": 0
       },
       "잡코리아": {
